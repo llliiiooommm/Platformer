@@ -1,0 +1,19 @@
+[package]
+name = "platformer"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "deep_night"
+path = "src/main.rs"
+
+[dependencies]
+macroquad = { version = "=0.4.16", features = ["audio"] }
+
+[profile.release]
+opt-level = 2
+lto = "thin"
+
+[patch.crates-io]
+# Physical key events on Linux; details are documented in README.md.
+miniquad = { path = "vendor/miniquad" }
