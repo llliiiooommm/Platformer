@@ -1,0 +1,17 @@
+# Rust build artifacts
+/target/
+
+# Logs
+*.log
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+
+# IDE metadata
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
